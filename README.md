@@ -35,7 +35,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <br>
-      <a href="https://apps.apple.com/jp/app/id6831431413"><img src="images/languessr.png" width="64" height="64" alt="Languessr"></a><br>
+      <a href="https://apps.apple.com/jp/app/id6831431413"><img src="images/languessr-icon.png" width="64" height="64" alt="Languessr"></a><br>
       <a href="https://apps.apple.com/jp/app/id6831431413"><b>Languessr</b></a><br>
       Wikipedia の文章を読んで、<br>何語かを当てる<br>
       <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"><br>
