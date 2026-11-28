@@ -13,6 +13,8 @@
 
 ## 🎨 趣味プロダクト
 
+### 📱 アプリ
+
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
@@ -55,6 +57,24 @@
     </td>
     <td align="center" valign="top" width="33%">
       <br>
+      <img src="images/snoretalk.png" width="64" height="64" alt="SnoreTalk"><br>
+      <b>SnoreTalk</b><br>
+      いびき・寝言の、<br>いつもと違う夜だけ知らせる<br>
+      <img src="https://skillicons.dev/icons?i=swift" width="28" height="28" alt="Swift" title="Swift"><br>
+      <img src="images/badges/wip.svg" alt="開発中">
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.com/jp/developer/hideki-ishikawa/id884748611) にあります。
+
+### 🌐 Web
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <br>
       <a href="https://emoojie.web.app/"><img src="images/emoojie.png" width="64" height="64" alt="Emoojie"></a><br>
       <a href="https://emoojie.web.app/"><b>Emoojie</b></a><br>
       絵文字を簡単に作って、<br>Slack に登録できる<br>
@@ -72,17 +92,22 @@
       <a href="https://cameidoscope.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
       <br><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <br>
-      <a href="https://ihideck.github.io/chronology/"><img src="images/chronology.png" width="64" height="64" alt="chronology"></a><br>
-      <a href="https://ihideck.github.io/chronology/"><b>chronology</b></a><br>
-      総理大臣・元号・偉人などの<br>年表のあつまり<br>
-      <img src="https://skillicons.dev/icons?i=js" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=github" width="28" height="28" alt="GitHub Pages" title="GitHub Pages"><br>
-      <a href="https://ihideck.github.io/chronology/"><img src="images/badges/web.svg" alt="Web"></a>
+      <a href="https://x.com/NenrinTimes100y"><img src="images/nenrin-times.png" width="64" height="64" alt="年輪新聞"></a><br>
+      <a href="https://x.com/NenrinTimes100y"><b>年輪新聞</b></a><br>
+      百年前の今朝の朝刊を、<br>毎朝 X に届ける<br>
+      <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="https://skillicons.dev/icons?i=gcp" width="28" height="28" alt="Google Cloud" title="Google Cloud"><br>
+      <a href="https://x.com/NenrinTimes100y"><img src="images/badges/x.svg" alt="X"></a>
       <br><br>
     </td>
+  </tr>
+</table>
+
+### 📚 データと学び
+
+<table>
+  <tr>
     <td align="center" valign="top" width="33%">
       <br>
       <a href="https://ihideck.github.io/geojson/"><img src="images/geojson.png" width="64" height="64" alt="geojson"></a><br>
@@ -102,7 +127,33 @@
       <a href="https://ihideck.github.io/langmap/"><img src="images/badges/web.svg" alt="Web"></a>
       <br><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://ihideck.github.io/chronology/"><img src="images/chronology.png" width="64" height="64" alt="chronology"></a><br>
+      <a href="https://ihideck.github.io/chronology/"><b>chronology</b></a><br>
+      総理大臣・元号・偉人などの<br>年表のあつまり<br>
+      <img src="https://skillicons.dev/icons?i=js" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=github" width="28" height="28" alt="GitHub Pages" title="GitHub Pages"><br>
+      <a href="https://ihideck.github.io/chronology/"><img src="images/badges/web.svg" alt="Web"></a>
+      <br><br>
+    </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://ihideck.github.io/human-genome/"><img src="images/human-genome.png" width="64" height="64" alt="human-genome"></a><br>
+      <a href="https://ihideck.github.io/human-genome/"><b>human-genome</b></a><br>
+      ヒトの参照ゲノムを、<br>自分で数えて図で確かめる<br>
+      <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=github" width="28" height="28" alt="GitHub Pages" title="GitHub Pages"><br>
+      <a href="https://ihideck.github.io/human-genome/"><img src="images/badges/web.svg" alt="Web"></a>
+      <a href="https://github.com/iHideck/human-genome"><img src="images/badges/github.svg" alt="GitHub"></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+### 🛠️ 開発ツール
+
+<table>
   <tr>
     <td align="center" valign="top" width="33%">
       <br>
@@ -122,30 +173,8 @@
       <a href="https://github.com/iHideck/gpc-mcp"><img src="images/badges/github.svg" alt="GitHub"></a>
       <br><br>
     </td>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <a href="https://x.com/NenrinTimes100y"><img src="images/nenrin-times.png" width="64" height="64" alt="年輪新聞"></a><br>
-      <a href="https://x.com/NenrinTimes100y"><b>年輪新聞</b></a><br>
-      百年前の今朝の朝刊を、<br>毎朝 X に届ける<br>
-      <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="https://skillicons.dev/icons?i=gcp" width="28" height="28" alt="Google Cloud" title="Google Cloud"><br>
-      <a href="https://x.com/NenrinTimes100y"><img src="images/badges/x.svg" alt="X"></a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <img src="images/snoretalk.png" width="64" height="64" alt="SnoreTalk"><br>
-      <b>SnoreTalk</b><br>
-      いびき・寝言の、<br>いつもと違う夜だけ知らせる<br>
-      <img src="https://skillicons.dev/icons?i=swift" width="28" height="28" alt="Swift" title="Swift"><br>
-      <img src="images/badges/wip.svg" alt="開発中">
-      <br><br>
-    </td>
   </tr>
 </table>
-
-iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.com/jp/developer/hideki-ishikawa/id884748611) にあります。
 
 ## 🐞 その他
 
