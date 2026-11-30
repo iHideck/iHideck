@@ -148,6 +148,26 @@ iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.c
       <a href="https://github.com/iHideck/human-genome"><img src="images/badges/github.svg" alt="GitHub"></a>
       <br><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://ihideck.github.io/tech-quest/"><img src="images/tech-quest.png" width="64" height="64" alt="テッククエスト"></a><br>
+      <a href="https://ihideck.github.io/tech-quest/"><b>テッククエスト</b></a><br>
+      仕事で使う6つの技術を、<br>図とコマンドで学ぶ<br>
+      <img src="https://skillicons.dev/icons?i=linux" width="28" height="28" alt="Linux" title="Linux"> <img src="https://skillicons.dev/icons?i=docker" width="28" height="28" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=github" width="28" height="28" alt="GitHub Pages" title="GitHub Pages"><br>
+      <a href="https://ihideck.github.io/tech-quest/"><img src="images/badges/web.svg" alt="Web"></a>
+      <a href="https://github.com/iHideck/tech-quest"><img src="images/badges/github.svg" alt="GitHub"></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://ihideck.github.io/evolab/"><img src="images/evolab.png" width="64" height="64" alt="耐性進化ラボ"></a><br>
+      <a href="https://ihideck.github.io/evolab/"><b>耐性進化ラボ</b></a><br>
+      薬への耐性を得る進化を、<br>動くシミュレーションで学ぶ<br>
+      <img src="https://skillicons.dev/icons?i=nextjs" width="28" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS"> <img src="https://skillicons.dev/icons?i=github" width="28" height="28" alt="GitHub Pages" title="GitHub Pages"><br>
+      <a href="https://ihideck.github.io/evolab/"><img src="images/badges/web.svg" alt="Web"></a>
+      <a href="https://github.com/iHideck/evolab"><img src="images/badges/github.svg" alt="GitHub"></a>
+      <br><br>
+    </td>
   </tr>
 </table>
 
