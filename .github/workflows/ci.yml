@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: 手元のファイル（画像など）のリンク
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: --offline --no-progress --include-fragments README.md
+          output: lychee/local.md
+      # 外のサイトが一時的に落ちても赤くしない。結果はジョブの Summary に出る
+      - name: 外のリンク
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: --no-progress --max-retries 3 --retry-wait-time 5 README.md
+          output: lychee/external.md
+          fail: false
