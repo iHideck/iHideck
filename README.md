@@ -57,6 +57,15 @@
     </td>
     <td align="center" valign="top" width="33%">
       <br>
+      <a href="https://apps.apple.com/jp/app/id6834784729"><img src="images/gungi.png" width="64" height="64" alt="軍戯"></a><br>
+      <a href="https://apps.apple.com/jp/app/id6834784729"><b>軍戯</b></a><br>
+      駒を3段まで積んで戦う、<br>9×9 の盤上ゲーム<br>
+      <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"><br>
+      <a href="https://apps.apple.com/jp/app/id6834784729"><img src="images/badges/app-store.svg" alt="App Store"></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
       <a href="https://apps.apple.com/jp/app/id6840266331"><img src="images/telepochi.png" width="64" height="64" alt="てれぽち"></a><br>
       <a href="https://apps.apple.com/jp/app/id6840266331"><b>てれぽち</b></a><br>
       テレビのチャンネルを、<br>iPhone から1タップで変える<br>
@@ -64,6 +73,8 @@
       <a href="https://apps.apple.com/jp/app/id6840266331"><img src="images/badges/app-store.svg" alt="App Store"></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <br>
       <a href="https://apps.apple.com/jp/app/id6840269371"><img src="images/landog.png" width="64" height="64" alt="LanDog"></a><br>
@@ -73,8 +84,6 @@
       <a href="https://apps.apple.com/jp/app/id6840269371"><img src="images/badges/app-store.svg" alt="App Store"></a>
       <br><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <br>
       <img src="images/snoretalk.png" width="64" height="64" alt="SnoreTalk"><br>
