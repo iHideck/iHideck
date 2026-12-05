@@ -69,41 +69,6 @@
 
 iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.com/jp/developer/hideki-ishikawa/id884748611) にあります。
 
-### 🌐 Web
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <a href="https://emoojie.web.app/"><img src="images/emoojie.png" width="64" height="64" alt="Emoojie"></a><br>
-      <a href="https://emoojie.web.app/"><b>Emoojie</b></a><br>
-      絵文字を簡単に作って、<br>Slack に登録できる<br>
-      <img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="images/tech/googlechrome.svg" width="28" height="28" alt="Manifest V3" title="Manifest V3"><br>
-      <a href="https://emoojie.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
-      <a href="https://chromewebstore.google.com/detail/emoojie/ekdgmkjbchccmbpgnjambbgfgakobhkl"><img src="images/badges/chrome-extension.svg" alt="Chrome 拡張"></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <a href="https://cameidoscope.web.app/"><img src="images/cameidoscope.png" width="64" height="64" alt="cameidoscope"></a><br>
-      <a href="https://cameidoscope.web.app/"><b>cameidoscope</b></a><br>
-      日本各地のライブカメラを、<br>地図から探せる<br>
-      <img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React"> <img src="images/tech/maplibre.svg" width="28" height="28" alt="MapLibre GL JS" title="MapLibre GL JS"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"><br>
-      <a href="https://cameidoscope.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <a href="https://x.com/NenrinTimes100y"><img src="images/nenrin-times.png" width="64" height="64" alt="年輪新聞"></a><br>
-      <a href="https://x.com/NenrinTimes100y"><b>年輪新聞</b></a><br>
-      百年前の今朝の朝刊を、<br>毎朝 X に届ける<br>
-      <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="https://skillicons.dev/icons?i=gcp" width="28" height="28" alt="Google Cloud" title="Google Cloud"><br>
-      <a href="https://x.com/NenrinTimes100y"><img src="images/badges/x.svg" alt="X"></a>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
 ### 📚 データと学び
 
 <table>
@@ -203,6 +168,41 @@ iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.c
       Google Play のリリースを、<br>Claude Code に頼める<br>
       <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="images/tech/modelcontextprotocol.svg" width="28" height="28" alt="MCP" title="MCP"> <img src="images/tech/googleplay.svg" width="28" height="28" alt="Google Play" title="Google Play"><br>
       <a href="https://github.com/iHideck/gpc-mcp"><img src="images/badges/github.svg" alt="GitHub"></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+### 🌐 Web
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://emoojie.web.app/"><img src="images/emoojie.png" width="64" height="64" alt="Emoojie"></a><br>
+      <a href="https://emoojie.web.app/"><b>Emoojie</b></a><br>
+      絵文字を簡単に作って、<br>Slack に登録できる<br>
+      <img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="images/tech/googlechrome.svg" width="28" height="28" alt="Manifest V3" title="Manifest V3"><br>
+      <a href="https://emoojie.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
+      <a href="https://chromewebstore.google.com/detail/emoojie/ekdgmkjbchccmbpgnjambbgfgakobhkl"><img src="images/badges/chrome-extension.svg" alt="Chrome 拡張"></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://cameidoscope.web.app/"><img src="images/cameidoscope.png" width="64" height="64" alt="cameidoscope"></a><br>
+      <a href="https://cameidoscope.web.app/"><b>cameidoscope</b></a><br>
+      日本各地のライブカメラを、<br>地図から探せる<br>
+      <img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React"> <img src="images/tech/maplibre.svg" width="28" height="28" alt="MapLibre GL JS" title="MapLibre GL JS"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"><br>
+      <a href="https://cameidoscope.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://x.com/NenrinTimes100y"><img src="images/nenrin-times.png" width="64" height="64" alt="年輪新聞"></a><br>
+      <a href="https://x.com/NenrinTimes100y"><b>年輪新聞</b></a><br>
+      百年前の今朝の朝刊を、<br>毎朝 X に届ける<br>
+      <img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"> <img src="https://skillicons.dev/icons?i=gcp" width="28" height="28" alt="Google Cloud" title="Google Cloud"><br>
+      <a href="https://x.com/NenrinTimes100y"><img src="images/badges/x.svg" alt="X"></a>
       <br><br>
     </td>
   </tr>
