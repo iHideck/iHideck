@@ -57,6 +57,26 @@
     </td>
     <td align="center" valign="top" width="33%">
       <br>
+      <a href="https://apps.apple.com/jp/app/id6840266331"><img src="images/telepochi.png" width="64" height="64" alt="てれぽち"></a><br>
+      <a href="https://apps.apple.com/jp/app/id6840266331"><b>てれぽち</b></a><br>
+      テレビのチャンネルを、<br>iPhone から1タップで変える<br>
+      <img src="https://skillicons.dev/icons?i=swift" width="28" height="28" alt="Swift" title="Swift"><br>
+      <a href="https://apps.apple.com/jp/app/id6840266331"><img src="images/badges/app-store.svg" alt="App Store"></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <a href="https://apps.apple.com/jp/app/id6840269371"><img src="images/landog.png" width="64" height="64" alt="LanDog"></a><br>
+      <a href="https://apps.apple.com/jp/app/id6840269371"><b>LanDog</b></a><br>
+      家の LAN につながる機器を、<br>一覧にして見張る<br>
+      <img src="https://skillicons.dev/icons?i=flutter" width="28" height="28" alt="Flutter" title="Flutter"><br>
+      <a href="https://apps.apple.com/jp/app/id6840269371"><img src="images/badges/app-store.svg" alt="App Store"></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <br>
       <img src="images/snoretalk.png" width="64" height="64" alt="SnoreTalk"><br>
       <b>SnoreTalk</b><br>
       いびき・寝言の、<br>いつもと違う夜だけ知らせる<br>
@@ -68,6 +88,22 @@
 </table>
 
 iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.com/jp/developer/hideki-ishikawa/id884748611) にあります。
+
+### 🖥️ デスクトップ
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="245">
+      <br>
+      <img src="images/desktopcritters.png" width="64" height="64" alt="Desktop Critters"><br>
+      <b>Desktop Critters</b><br>
+      Mac と Windows の画面を、<br>猫が気ままに歩き回る<br>
+      <img src="https://skillicons.dev/icons?i=tauri" width="28" height="28" alt="Tauri" title="Tauri"> <img src="https://skillicons.dev/icons?i=rust" width="28" height="28" alt="Rust" title="Rust"> <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"><br>
+      <img src="images/badges/wip.svg" alt="開発中">
+      <br><br>
+    </td>
+  </tr>
+</table>
 
 ### 📚 データと学び
 
