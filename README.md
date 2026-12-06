@@ -86,11 +86,11 @@
     </td>
     <td align="center" valign="top" width="33%">
       <br>
-      <img src="images/snoretalk.png" width="64" height="64" alt="SnoreTalk"><br>
-      <b>SnoreTalk</b><br>
+      <a href="https://apps.apple.com/jp/app/id6833713744"><img src="images/snoretalk.png" width="64" height="64" alt="SnoreTalk"></a><br>
+      <a href="https://apps.apple.com/jp/app/id6833713744"><b>SnoreTalk</b></a><br>
       いびき・寝言の、<br>いつもと違う夜だけ知らせる<br>
       <img src="https://skillicons.dev/icons?i=swift" width="28" height="28" alt="Swift" title="Swift"><br>
-      <img src="images/badges/wip.svg" alt="開発中">
+      <a href="https://apps.apple.com/jp/app/id6833713744"><img src="images/badges/app-store.svg" alt="App Store"></a>
       <br><br>
     </td>
   </tr>
