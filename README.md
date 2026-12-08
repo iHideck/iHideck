@@ -104,11 +104,11 @@ iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.c
   <tr>
     <td align="center" valign="top" width="245">
       <br>
-      <img src="images/desktopcritters.png" width="64" height="64" alt="Desktop Critters"><br>
-      <b>Desktop Critters</b><br>
-      Mac と Windows の画面を、<br>猫が気ままに歩き回る<br>
+      <a href="https://desktopcritters.web.app/"><img src="images/desktopcritters.png" width="64" height="64" alt="Desktop Critters"></a><br>
+      <a href="https://desktopcritters.web.app/"><b>Desktop Critters</b></a><br>
+      Mac と Windows の画面を、<br>猫や犬が気ままに歩き回る<br>
       <img src="https://skillicons.dev/icons?i=tauri" width="28" height="28" alt="Tauri" title="Tauri"> <img src="https://skillicons.dev/icons?i=rust" width="28" height="28" alt="Rust" title="Rust"> <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"><br>
-      <img src="images/badges/wip.svg" alt="開発中">
+      <a href="https://desktopcritters.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
       <br><br>
     </td>
   </tr>
