@@ -263,11 +263,11 @@ iOS アプリの一覧は [App Store の開発者ページ](https://apps.apple.c
     </td>
     <td align="center" valign="top" width="33%">
       <br>
-      <a href="https://himuro.web.app/"><img src="images/himuro.png" width="64" height="64" alt="himuro"></a><br>
-      <a href="https://himuro.web.app/"><b>himuro</b></a><br>
+      <a href="https://himuro.web.app/about"><img src="images/himuro.png" width="64" height="64" alt="himuro"></a><br>
+      <a href="https://himuro.web.app/about"><b>himuro</b></a><br>
       フロンの簡易点検を、<br>Web で記録・管理できる<br>
       <img src="https://skillicons.dev/icons?i=nextjs" width="28" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=firebase" width="28" height="28" alt="Firebase" title="Firebase"><br>
-      <a href="https://himuro.web.app/"><img src="images/badges/web.svg" alt="Web"></a>
+      <a href="https://himuro.web.app/about"><img src="images/badges/web.svg" alt="Web"></a>
       <br><br>
     </td>
     <td width="33%"></td>
